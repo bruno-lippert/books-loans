@@ -1,4 +1,4 @@
-# Projeto Final - API de Empréstimo de Livros
+# API de Empréstimo de Livros
 
 Este projeto é uma API RESTful para gerenciamento de empréstimos de livros, desenvolvida como parte do curso "Aplicações Web com NodeJS" da OneBitCode.
 
@@ -25,8 +25,8 @@ Este projeto é uma API RESTful para gerenciamento de empréstimos de livros, de
 3.  **Configuração do Ambiente (.env)**:
     Certifique-se de ter um arquivo `.env` na raiz do projeto com as seguintes variáveis (exemplo):
     ```env
-    PORT=3000
-    JWT_KEY=sua_chave_secreta_aqui
+    PORT=
+    JWT_KEY=
     ```
 
 ## Como Rodar
